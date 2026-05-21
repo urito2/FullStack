@@ -1,0 +1,23 @@
+.reto2 {
+    display: grid;
+    grid-template-areas: 
+    'hero hero sidebarA'
+    'hero hero sidebarA'
+    'contentA contentA asideA';
+}
+.hero {
+    background-color: blueviolet;
+    grid-area: hero;
+}
+.sidebarA {
+    background-color: aquamarine;
+    grid-area: sidebarA;
+}
+.contentA {
+    background-color: yellow;
+    grid-area: contentA;
+}
+.asideA {
+    background-color: tomato;
+    grid-area: asideA;
+}

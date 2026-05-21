@@ -1,0 +1,9 @@
+.Desafio4 {
+    display: flex;
+}
+.sidebar {
+    width: 250px;
+}
+.Main {
+    flex: 1;
+}

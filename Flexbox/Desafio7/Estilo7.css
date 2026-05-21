@@ -1,0 +1,16 @@
+.Desafio7 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.Logo {
+    justify-content: flex-start;
+}
+.Enlaces {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.Login {
+    justify-content: flex-end;
+}

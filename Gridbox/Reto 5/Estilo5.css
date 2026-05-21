@@ -1,0 +1,165 @@
+html {
+    background-color: #0d0d12;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+body {
+    display: grid;
+    grid-template-areas: 
+        'd d'
+        'a m'
+        'f f';
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr auto;
+    gap: 20px;
+    width: 1200px;
+    height: 750px;
+    padding: 25px;
+    background-color: #171821;
+    border-radius: 15px;
+    color: white;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.dashboard {
+    grid-area: d;
+    background-color: #5c4de5;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    border-radius: 10px;
+}
+
+.dashboard img {
+    width: 30px;
+    border-radius: 4px;
+}
+
+.dashboard h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.asideA {
+    grid-area: a;
+    background-color: #262736;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.asideA p {
+    background-color: #323344;
+    color: #a0a0b0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin: 0;
+    font-size: 15px;
+}
+
+.asideA p:first-child {
+    background-color: #5c4de5;
+    color: white;
+}
+
+.mainA {
+    grid-area: m;
+    display: flex;
+    gap: 20px;
+}
+
+.ventasA, .usuariosA, .pedidosA {
+    background-color: #262736;
+    padding: 25px;
+    border-radius: 10px;
+    width: 33.3%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.titA {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #a0a0b0;
+}
+
+.porA {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.porA.v {
+    background-color: #1a4231;
+    color: #4ade80;
+}
+
+.porA.vi {
+    background-color: #3b2a63;
+    color: #a78bfa;
+}
+
+.porA.n {
+    background-color: #5c3018;
+    color: #fb923c;
+}
+
+.num1, .num2, .num3 {
+    font-size: 55px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.num1 {
+    color: #60a5fa;
+}
+
+.num2 {
+    color: #a78bfa;
+}
+
+.num3 {
+    color: #fb923c;
+}
+
+.azul, .violeta, .naranja {
+    height: 8px;
+    border-radius: 4px;
+}
+
+.azul {
+    background-color: #60a5fa;
+    width: 75%;
+}
+
+.violeta {
+    background-color: #a78bfa;
+    width: 50%;
+}
+
+.naranja {
+    background-color: #fb923c;
+    width: 30%;
+}
+
+.futa {
+    grid-area: f;
+    background-color: #262736;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    color: #a0a0b0;
+    font-size: 13px;
+}

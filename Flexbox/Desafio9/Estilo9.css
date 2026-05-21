@@ -1,0 +1,12 @@
+.Desafio9 {
+  display: flex;
+  justify-content: space-between;
+}
+.columnas {
+  display: flex;
+  gap: 40px;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+}
